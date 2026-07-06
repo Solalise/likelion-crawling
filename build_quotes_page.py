@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 CSV_PATH = Path("quotes.csv")
-HTML_PATH = Path("quotes.html")
+HTML_PATH = Path("index.html")
 DATA_PATH = Path("quotes_data.js")
 
 
